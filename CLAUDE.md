@@ -1,6 +1,6 @@
 # The Guest Room
 
-First-person low-poly psychological stealth horror. Windows PC, Unity 6.7 LTS, URP, C#.
+First-person low-poly psychological stealth horror. Windows PC, Unity 6.7 LTS (6000.7.1f1), URP, C#.
 
 - Specification: `Documentation/THE_HOUSE_HAS_NO_EXIT_GDD_AND_CLAUDE_BUILD_PLAN.md` (the GDD uses the old title)
 - Audit and open decisions: `Documentation/PROJECT_AUDIT.md`

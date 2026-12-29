@@ -7,7 +7,12 @@ The repository was empty: no commits, Unity project, scenes, scripts, packages o
 Every system in GDD section 10 is missing. There is nothing to reuse or repair.
 The owner chose to start a fresh project.
 
-The Unity version, URP, packages and Input System are unconfirmed until the project is created.
+## Project baseline (added after the audit)
+Assembled from Unity's official `com.unity.template.urp-blank` 17.3.2 (checksum verified), without running the Unity editor.
+
+- Unity 6000.7.1f1 (LTS), URP 17.7.0, Input System 6.7.0 (new input handling only), uGUI 2.7.0, Test Framework 1.9.0 (indirect dependency)
+- Changed from the template: company and product name, application identifiers, product GUID; added `ProjectVersion.txt`; removed the template's own entry from `packages-lock.json`
+- **Unverified:** the project has not yet been opened, compiled or run in Unity
 
 ## Open decisions
 | # | Decision | Needed by |
